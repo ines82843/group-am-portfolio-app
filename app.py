@@ -21,7 +21,7 @@ st.set_page_config(page_title="Group AM - 60/40 + Min-Vol Tilt", layout="wide")
 NAVY, GREY, TEAL, ORANGE = "#1f3b73", "#8a8a8a", "#2a9d8f", "#e76f51"
 DEFAULTS = {"usmv_pct": 10, "cost_bps": 10, "rebalance": "annual",
             "start": dt.date(2016, 1, 1), "end": dt.date(2025, 12, 31)}
-GITHUB_URL = "https://github.com/<your-account>/group-am-portfolio-app"  # TODO
+GITHUB_URL = "https://github.com/ines82843/group-am-portfolio-app"  # TODO
 
 
 # ---------------------------------------------------------------------------
