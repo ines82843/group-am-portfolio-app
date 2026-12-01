@@ -20,7 +20,7 @@ The app has three tabs:
   and the metrics for tilts from 0% to 30%.
 - **Strategy & method**: target allocation (Table 1), backtest assumptions, risks and conclusion.
 
-**Live app:** <add Streamlit URL here>
+**Live app:** https://group-am-portfolio-app.streamlit.app/
 
 ## Files
 
